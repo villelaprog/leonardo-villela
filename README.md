@@ -1,23 +1,13 @@
 <div align="center">
-  <img src="https://vercel.app|%20Redes%20&%20Linux%20|%20Segurança%20Cibernética&descAlignY=58&descSize=16" width="100%"/>
+  <h1>🛡️ LEONARDO JOSÉ VILELA DE OLIVEIRA 💻</h1>
+  <p><strong>Suporte Técnico (N1/N2) | Atendimento em TI | Técnico de TI Júnior | Segurança Cibernética</strong></p>
+  <p>📍 <strong>Sobradinho – Brasília, DF</strong> &nbsp;|&nbsp; 💼 <strong>Disponível para atuação Presencial, Híbrida ou Remota</strong></p>
 
   <p>
-    <a href="https://linkedin.com" target="_blank">
-      <img src="https://shields.io" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:leonardovillela102@gmail.com">
-      <img src="https://shields.io" alt="Email"/>
-    </a>
-    <a href="https://wa.me" target="_blank">
-      <img src="https://shields.io" alt="WhatsApp"/>
-    </a>
-    <a href="https://github.com" target="_blank">
-      <img src="https://shields.io" alt="GitHub"/>
-    </a>
-  </p>
-
-  <p>
-    📍 <strong>Sobradinho – Brasília, DF</strong> &nbsp;|&nbsp; 💼 <strong>Disponível para atuação Presencial, Híbrida ou Remota</strong>
+    <a href="https://linkedin.com" target="_blank">🔗 <strong>LinkedIn</strong></a> &nbsp;|&nbsp;
+    <a href="mailto:leonardovillela102@gmail.com">📧 <strong>leonardovillela102@gmail.com</strong></a> &nbsp;|&nbsp;
+    <a href="https://wa.me" target="_blank">📱 <strong>(61) 98220-6157</strong></a> &nbsp;|&nbsp;
+    <a href="https://github.com" target="_blank">💻 <strong>GitHub</strong></a>
   </p>
 </div>
 
@@ -88,11 +78,4 @@ Possuo conhecimentos sólidos em administração de ambientes **Linux**, **redes
 
 ---
 
-### 📊 Estatísticas no GitHub
 
-<div align="center">
-  <img height="165em" src="https://vercel.app"/>
-  <img height="165em" src="https://vercel.app"/>
-</div>
-
-<img src="https://vercel.app" width="100%"/>
